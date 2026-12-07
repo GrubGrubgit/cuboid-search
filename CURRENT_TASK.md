@@ -44,3 +44,11 @@
 - Gate tests/test_l2.py: SIGKILL mid-run -> rerun -> rows 1..14 exactly once,
   64/64 coverage, state next_a=15. EXIT 0.
 - Lane A live: P_au coprime a<u<=2a. Reducible HITs print loudly + full proof.
+
+## L3 first blood 2026-12-07 (proven at residue level, novelty unverified)
+- Lane C reproduced the 7/19/17 rules exactly (calibration) and killed two
+  false discoveries (49 = trivial lifting; 23/31 = universal zero-edge lemma).
+- Candidate lemma-125: (0,0,1) residues extend iff s != x^2 mod 125; stuck keys
+  exactly (25,25),(100,100) with v5(g^2)=1. Gate tests/test_125.py EXIT 0.
+  Docs: docs/lemma-125.md + docs/lanes.md. Literature check still open.
+- Lane A sweep still running (PID 18680); no reducible hits so far.

@@ -1,0 +1,33 @@
+# Candidate lemma: a 125-level refinement of the 5-rule (2026-12-07)
+
+## Status: computationally proven at residue level; NOVELTY UNVERIFIED
+Do not publish or claim novelty until checked against Rathbun/Roberts/Sh Spohn literature.
+
+## Statement (residue level, proven by exhaustion in tests/test_125.py)
+Let (a,b,c) be residues mod 125 with exact 5-adic pattern (0,0,1) (exactly one
+edge divisible by 5, not by 25) satisfying the three Euler face conditions
+(each pairwise sum of squares is a quadratic residue mod 125).
+Let x be the 5-divisible edge and s the sum of squares of the other two.
+Then: the triple extends to a perfect residue (a^2+b^2+c^2 a square mod 125)
+IF AND ONLY IF s != x^2 (mod 125).
+The stuck keys are exactly (s,x^2) = (25,25) and (100,100): 12000 residues;
+104 extend keys cover the other 36060. Zero mixed keys (n = 48060).
+
+## Human-readable half (stuck direction)
+s, x^2 in {25, 100} with s = x^2 gives g^2 = s + x^2 in {50, 75} mod 125,
+both of 5-adic valuation exactly 1 (odd) -- hence quadratic non-residues.
+No Euler triple reducing to a stuck key can be perfect.
+
+## Integer corollary
+Any Euler brick with 5-adic pattern (0,0,1) whose mod-125 reduction has
+s == x^2 (mod 125) is not a perfect cuboid. Rules out 25% of the (0,0,1)
+residue class (12000/48060).
+
+## Evidence
+- tests/test_125.py EXIT 0 (this file is the proof; rerun it).
+- Discovery trail: laneC scans (docs) -> mod-125 gap 12000 -> valuation split
+  -> key separation 104/2/0 -> valuation argument.
+- Calibration: the same machinery reproduces the 7-rule (mod 7, exact), the
+  19-rule (mod 19, exact), the 17-rule (mod 17, pool incl. face/g^2, exact),
+  and the trivial universal lemma (zero edge mod m always extends, since
+  g^2 then equals a required-square face diagonal).
