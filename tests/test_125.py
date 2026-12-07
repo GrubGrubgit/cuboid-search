@@ -5,8 +5,10 @@ import sys
 m = 125
 sq = set((x * x) % m for x in range(m))
 def v5(x):
+    if x == 0:
+        return 9
     v = 0
-    while x % 5 == 0 and x != 0 and v < 4:
+    while x % 5 == 0 and v < 4:
         x //= 5; v += 1
     return v
 ext_keys = set(); stuck_keys = set()

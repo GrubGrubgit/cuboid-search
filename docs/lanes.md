@@ -76,3 +76,14 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
     s=64 x2=0 ext=3600 stuck=0 s==x2?False
     s=81 x2=0 ext=3600 stuck=0 s==x2?False
     s=100 x2=0 ext=3600 stuck=0 s==x2?False
+- H9 val(0) bug + cleanup (2026-12-07, HONEST RETRACTION of contaminated numbers):
+  analyzers used val(0)==0, so residue 0 was misclassified as a unit and
+  zero-containing triples polluted the (0,0,0) counts. The 343 '87319 extenders'
+  were PHANTOMS (zero-edge triples extend by the universal-trivial zero-edge rule).
+  (1,1,1) counts were always clean (val(0)=0 never equals 1). test_125.py had the
+  same latent v5 bug (FIXED: v5(0)=9, gate re-run PASS, key sets IDENTICAL).
+  169 zero-containing Euler triples: 409825 (0 stuck) -- the contamination, now excised.
+  125 clean population: n=36000 extend=24000 stuck=12000 (was: n=48060 with zero pollution).
+  CLEAN verdicts: 343 true-coprime euler=2823576 extend=0 stuck=2823576 (descent theorem holds);
+  169 true-coprime euler=210912 extend=16224 stuck=194688 (G0mod13 split: u==0 extends).
+  mod-7 nonzero-squares cube: euler=3 stuck=3 (all-equal-squares proof confirmed by exhaustion).

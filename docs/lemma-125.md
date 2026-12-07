@@ -64,3 +64,10 @@ novelty still unproven. Next: check Rathbun table text + Stoll-Testa if reachabl
   Roberts 2010 Gazette note (3pp; guessed austms URL 404s; scope suggests it is
   subsumed by the classical list above).
 - Verdict unchanged: NOT FOUND anywhere surveyed; novelty still unproven.
+
+### Correction 2026-12-07 (val(0) bug fixed)
+The discovery-time counts (n=48060, 104 extend keys) included zero-containing
+triples via a val(0)==0 misclassification. Clean population (true (0,0,1), v5(0)=9):
+n=36000, extend=24000, stuck=12000; extend keys: 4; stuck keys: exactly {(25,25),(100,100)};
+zero mixed keys. tests/test_125.py (fixed) is the proof; rerun it. The lemma stands,
+sharper than first reported.
