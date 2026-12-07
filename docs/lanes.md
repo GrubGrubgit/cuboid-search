@@ -352,3 +352,4 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   Hensel, 18 keys agree); test_2197.py enumeration retained as corroboration.
   Novelty still unverified. All prime-power residue lemmas (125/625,
   343-(1,1,1), 169-coprime, 2197) now have human proofs.
+- Ops (2026-12-07): all device procs found dead incl both sweepers (only sshd/bridge left; likely app-level kill). No data lost: jsonl intact, resume logic restarted row A-78 and row T-18 fresh. Relaunched detached (A pid 28671, T pid 28690, PPID 1, logs appended).
