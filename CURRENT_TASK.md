@@ -79,3 +79,5 @@
 - Lane Q: PARKED (kill-safe, data kept). Lane T: restarted amax 40 cap 6.
 
 ## Lemmas 2026-12-07: 343-(1,1,1) stuck (8232/8232 + human proof), 169-coprime (210912, G==0 mod 13; human proof open). Gates green. Novelty open.
+
+## H11/H12 2026-12-07: T amax->20 (doubling curve); lemma-169 HUMAN PROOF (orbit argument).

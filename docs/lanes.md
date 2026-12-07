@@ -94,3 +94,16 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   16224 extend exactly the G==0 mod 169 ones (mod-13 fact residue-proven, human
   proof open). Both novelty-UNVERIFIED. The val(0) bug is fixed everywhere that
   mattered; zero-edge triples all extend (universal-trivial, 169: 409825/409825).
+
+- H11 lane-T amax 40 -> 20 (2026-12-07): row cost doubling per a (a=13: 349s/78 =
+  4.5s/inst; a=14: 603s/69 = 8.7s/inst; was 2.0s at a=10). Extrapolated 15..40 needs
+  weeks (Mignotte superlinear on degree-12 triples); 15..20 needs ~40h. Cut documented,
+  reversible (rows append; extend later if curve bends). Restarted --amax 20, cap 6,
+  resumed at next_a=15; rows 1-14 kept.
+- H12 lemma-169 HUMAN PROOF found (2026-12-07): mod-13 nonzero squares {1,3,4,9,10,12};
+  pair-sum table (each value has exactly 3 square-sum partners); x4 is a 6-cycle
+  automorphism of the partner graph (scaling by a square preserves everything), so WLOG
+  A=1: partners {3,9,12}; C must partner both 1 and B: B=3->C=9, B=9->C=3, B=12->none.
+  Hence every mod-13 square-Euler triple is a permutation of (1,3,9) (single orbit:
+  scalings give (4,10,12)), total 13 = 0 mod 13. The 12-case exhaustion is now
+  human-checkable (~10 min by hand). Lemma-169 fully proved (residue + human).

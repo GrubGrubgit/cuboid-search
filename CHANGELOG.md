@@ -2,3 +2,4 @@
 ## 2026-12-07 — L3 candidate lemma-125 (residue-proven, novelty open) + lane A live
 ## 2026-12-07 — retune: budgeted Hensel (cap 6), A amax 300, Q parked, T kept (all gates green)
 ## 2026-12-07 — lemmas 343-(1,1,1) + 169-coprime (residue-proven, gates green)
+## 2026-12-07 — T amax 20; lemma-169 human proof (orbit of (1,3,9))
