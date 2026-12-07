@@ -32,7 +32,8 @@ for tag in ("laneA", "laneQ", "laneT"):
             pass
     out["lanes"][tag] = {"rows": rows, "max_a": maxa, "amax": amax, "tested": tested,
                           "irreducible": irr, "undecided": und}
-out["lemma125"] = {"statement": "mod-125 (0,0,1): extends iff s != x^2", "status": "computationally proven, novelty unverified"}
+out["lemma125"] = {"statement": "mod-125 (0,0,1): extends iff s==0 or G==0", "status": "computationally proven, novelty unverified"}
+out["lemma625"] = {"statement": "mod-625 (0,0,1): extends iff s==0 or G==0", "status": "computationally proven (3.3M lifts), novelty unverified"}
 path = os.path.join(base, "summary.json")
 tmp = path + ".tmp"
 fh = open(tmp, "w")

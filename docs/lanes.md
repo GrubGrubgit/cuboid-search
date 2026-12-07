@@ -175,3 +175,11 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   round-trips, domain guards, smoke); test_l1/test_l2 still green. Lane T
   restarted on new code (partial row-15 lost, rows 1-14 kept via jsonl).
   H14 strategic note corrected: F-complete value is decisiveness, not speed.
+
+- H18 lemma-625 PROVEN + GATED (2026-12-07): mod-625 [0,0,1]-class lifts cleanly.
+  s in {0}+V (11 values) always; extends <=> s==0 or G==0 mod 625 (20 extend
+  keys, 90 stuck, 0 mixed, 0 rule-mismatches; tests/test_625.py EXIT 0 over
+  ~3.3M Euler lifts). Also SHARPENS lemma-125 (doc refinement appended;
+  dashboard statement updated). Stuck set is not just lifts of 125-stuck keys
+  ((25,100) flips by level: G=125==0 mod 125 extends, !=0 mod 625 stuck).
+  p-concentration scan recorded (13 unique in full concentration). Novelty open.

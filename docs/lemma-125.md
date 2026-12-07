@@ -71,3 +71,8 @@ triples via a val(0)==0 misclassification. Clean population (true (0,0,1), v5(0)
 n=36000, extend=24000, stuck=12000; extend keys: 4; stuck keys: exactly {(25,25),(100,100)};
 zero mixed keys. tests/test_125.py (fixed) is the proof; rerun it. The lemma stands,
 sharper than first reported.
+
+## Refinement (2026-12-07, via lemma-625 analysis)
+The "iff s != x^2" above is loose: s=0 (a square) extends, and V-squares
+with s+t==0 mod 125 extend. Sharp rule at both levels: extends <=> s==0
+or G==0 mod 5^k. See docs/lemma-625.md. Enumeration behind this doc unchanged.
