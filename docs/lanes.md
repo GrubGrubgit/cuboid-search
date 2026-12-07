@@ -318,3 +318,16 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   ~1.3M lifts, both directions). Doc `docs/lemma-2197.md`.
 - Human proof OPEN. p=13 = first structured case at level 3 (7, 11 universal;
   p=5 special at level 2). Cubic-character explanation suspected (13 = 1 mod 3).
+- H27 Lemma-2 2-adic gap CLOSED, P_au 4+4 repair COMPLETE (2026-12-07).
+  Repair v2 replaces paper Step 5: (28) -> U,V coprime split ->
+  k^2=r^4+34r^2W+W^2 (W square). Quartic <-> E1: y^2=x^3+40x^2+144x
+  (exact model, disc 2^18*3^4). Full 2-descent: Selmer killed mod 16
+  (E1 d=±2,±6), mod 3 (E1' d=2), sum-of-squares (E1' d=-1,-2 neg-def);
+  rank 0, torsion exactly 8 (#E1(F5)=8). Preimages force quartic X in
+  {0,±1}, contradicting r odd / c even. Gate tests/test_lemma2_2adic.py
+  EXIT 0 (40/40): also covers Steps 1-3, p=2 (B),(C),x=d+1,x=d, p>=3
+  d>x,d=x, and the p=3,d<x patch (x=2d+1 via h-clearing + mod-9 both
+  signs; paper assumed p>=5). Small search r<=3000 odd, c<=3000 even:
+  no solutions (corroboration). Lemma 2 HOLDS all cases; P_au 4+4 fully
+  machine-checked (paper as printed still has the gap; ours is repaired).
+  Human proofs of lemma-625/343-coprime/2197 remain open.
