@@ -37,3 +37,10 @@
   Hensel correction formula ((E-AG)/H, not (E-AH)/G).
 - Sweep throughput: ~225 instances/s (degree-8, 4 primes) on this phone.
 - Next: L2 checkpointed 24/7 sweep harness.
+
+## L2 DONE 2026-12-07 (proven)
+- Sweep src/sweep.py: resume-safe by construction (done-set reloaded from
+  jsonl, single write+fsync per row, state display-only).
+- Gate tests/test_l2.py: SIGKILL mid-run -> rerun -> rows 1..14 exactly once,
+  64/64 coverage, state next_a=15. EXIT 0.
+- Lane A live: P_au coprime a<u<=2a. Reducible HITs print loudly + full proof.
