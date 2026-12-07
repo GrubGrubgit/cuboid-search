@@ -28,3 +28,12 @@
   delegated authority, will stop on objection.
 - 2026-12-07 project folder cuboid-search (no generator yet; dashboard generator
   comes at L4). 6cyb8gl8ow stays parked.
+
+## L1 DONE 2026-12-07 (proven, commit d876272)
+- Kernel: src/kernel/cuboid.py (checks + known obstructions) + poly.py
+  (Fp arithmetic, Cantor-Zassenhaus, symmetric Hensel lift, classify).
+- Gate tests/test_l1.py: 17/17 PASS, EXIT 0 (docs/L1-evidence.log). Bugs found
+  and fixed by the gate: zero-derivative mod p, gcd(0,b), DDF zero-gcd,
+  Hensel correction formula ((E-AG)/H, not (E-AH)/G).
+- Sweep throughput: ~225 instances/s (degree-8, 4 primes) on this phone.
+- Next: L2 checkpointed 24/7 sweep harness.
