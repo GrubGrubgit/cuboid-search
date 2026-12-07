@@ -48,3 +48,9 @@ Result: stuck keys exactly 32 = 8 t'-values x {2,4,9,13}; stuck ratios
 exactly {2,4,9,13} ("match"); 0 violations of the H31 rule anywhere; 0 stuck
 keys in the spot sample (all extend, as predicted); uniform key weights.
 Artifact: session-home plift3_17.json. The predicted 17^3 pattern is real.
+
+## 19^3 confirmation (2026-12-07, H38)
+p = 19 == 3 mod 4 predicts universal extension -- stronger: the S0 base
+class is EMPTY (2,807,136 Euler base triples mod 361 scanned, zero with
+s == 0). 20.6M spot-sample lifts, 0 stuck, 0 violations. The p == 3 mod 4
+branch of the theorem holds with room to spare.

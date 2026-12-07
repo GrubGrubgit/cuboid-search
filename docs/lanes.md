@@ -408,3 +408,9 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   C->C0 iso, disc, h factor, C(F3), C(Q) points, P_s values, identity (26);
   gate 12 checks green. Rank bound + Coleman integrals stay Magma-certified.
   Lane Q NOT retired -- keeps sweeping.
+
+- H38 (2026-12-07): 19^3 prediction CONFIRMED (universal, p == 3 mod 4).
+  2.8M base triples mod 361 scanned: S0 class EMPTY (no [0,0,1]-Euler base
+  with s == 0 mod 361 exists at all); 3000-base NS spot sample, 20.6M lifts,
+  0 stuck, 0 viol, ratio_status no-occurrence. Artifact session-home
+  plift3_19.json; script scratch/screen_plift3_19.py.
