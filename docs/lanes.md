@@ -414,3 +414,8 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   with s == 0 mod 361 exists at all); 3000-base NS spot sample, 20.6M lifts,
   0 stuck, 0 viol, ratio_status no-occurrence. Artifact session-home
   plift3_19.json; script scratch/screen_plift3_19.py.
+
+- H39 (2026-12-07): 23^3 universal CONFIRMED (same shape as 19^3).
+  7.7M base triples mod 529 scanned: S0 class EMPTY; 3000-base NS sample,
+  36.5M lifts, 0 stuck, 0 viol, ratio_status no-occurrence.
+  Artifact session-home plift3_23.json; script screen_plift3_23.py (workspace scratch/).

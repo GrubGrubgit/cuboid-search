@@ -54,3 +54,8 @@ p = 19 == 3 mod 4 predicts universal extension -- stronger: the S0 base
 class is EMPTY (2,807,136 Euler base triples mod 361 scanned, zero with
 s == 0). 20.6M spot-sample lifts, 0 stuck, 0 violations. The p == 3 mod 4
 branch of the theorem holds with room to spare.
+
+## 23^3 confirmation (2026-12-07, H39)
+Same shape as 19^3: 7,680,800 Euler base triples mod 529, S0 empty,
+36.5M spot lifts, 0 stuck, 0 violations. Third empirical confirmation
+(17 exact-pattern, 19 + 23 universal).
