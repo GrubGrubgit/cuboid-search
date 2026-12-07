@@ -21,3 +21,58 @@
   progress/laneQ.jsonl). T kept at amax 40 (0.3s/instance at a=10, ~10k
   instances total, curve watched). Mixed budgets auditable per row: rows 1-48
   subset_cap=null, rows 49+ subset_cap=6.
+
+- H8 prime-power extension scan: OPEN (launched 2026-12-07). laneC.py --mods
+  81,169,243,343 (3^4, 13^2, 3^5, 7^3) in background (logs/laneC-pp.log). Rationale:
+  lemma-125 came from 5^3; the (0,0,1)-style 5-adic analysis may generalize to
+  other prime powers. 125-run is the calibration (must reproduce the 12000-key gap).
+  343^3 = 40M triples is the heavy one (~10-20 min est.); rest are minutes.
+  Results to be classified into lanes.md on completion (proven/dead per mod).
+
+- H8 scan RESULTS (logs/laneC-pp.log, 2026-12-07):
+  m=81 (3^4): euler 70713 = perfect 70713. NO gap. DEAD.
+  m=243 (3^5): euler 1684719 = perfect 1684719. NO gap. DEAD.
+  m=169 (13^2): euler 620737, perfect 426049, STUCK 194688 -- ALL in valuation
+    pattern (0,0,0) (no edge divisible by 13); every 13-divisible pattern extends
+    fully (stuck=0). Single-div key spaces pure-extend. Analysis: stage-1 done
+    (analyzer ~/analyze169.py); the (0,0,0) coprime-class structure is the open
+    question (no distinguished divisible edge; needs a symmetric key).
+  m=343 (7^3): euler 8166487, perfect 5334679, STUCK 2831808. CANDIDATE.
+    Stage-1 report:
+m=343 euler=8166487 stuck=2831808 (78.6s)
+== euler by valuation-pattern (top 12) ==
+  pat=(0, 0, 1) euler=3704526 stuck=0
+  pat=(0, 0, 0) euler=2910895 stuck=2823576
+  pat=(0, 0, 2) euler=529218 stuck=0
+  pat=(0, 1, 1) euler=520380 stuck=0
+  pat=(0, 1, 2) euler=446040 stuck=0
+  pat=(0, 2, 2) euler=31860 stuck=0
+  pat=(1, 1, 2) euler=10584 stuck=0
+  pat=(1, 1, 1) euler=8232 stuck=8232
+  pat=(1, 2, 2) euler=4536 stuck=0
+  pat=(2, 2, 2) euler=216 stuck=0
+== stuck patterns (top 12) ==
+  pat=(0, 0, 0) stuck=2823576 euler=2910895
+  pat=(1, 1, 1) stuck=8232 euler=8232
+pat=(0, 0, 1) keys=444 pure_ext=444 pure_stuck=0 MIXED=0
+    s=0 x2=49 ext=42 stuck=0 s==x2?False
+    s=0 x2=196 ext=42 stuck=0 s==x2?False
+    s=0 x2=98 ext=42 stuck=0 s==x2?False
+    s=1 x2=49 ext=8400 stuck=0 s==x2?False
+    s=1 x2=196 ext=8400 stuck=0 s==x2?False
+    s=1 x2=98 ext=8400 stuck=0 s==x2?False
+    s=4 x2=49 ext=8400 stuck=0 s==x2?False
+    s=4 x2=196 ext=8400 stuck=0 s==x2?False
+    s=4 x2=98 ext=8400 stuck=0 s==x2?False
+    s=9 x2=49 ext=8400 stuck=0 s==x2?False
+pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
+    s=0 x2=0 ext=18 stuck=0 s==x2?True
+    s=1 x2=0 ext=3600 stuck=0 s==x2?False
+    s=4 x2=0 ext=3600 stuck=0 s==x2?False
+    s=9 x2=0 ext=3600 stuck=0 s==x2?False
+    s=16 x2=0 ext=3600 stuck=0 s==x2?False
+    s=25 x2=0 ext=3600 stuck=0 s==x2?False
+    s=36 x2=0 ext=3600 stuck=0 s==x2?False
+    s=64 x2=0 ext=3600 stuck=0 s==x2?False
+    s=81 x2=0 ext=3600 stuck=0 s==x2?False
+    s=100 x2=0 ext=3600 stuck=0 s==x2?False
