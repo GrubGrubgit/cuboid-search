@@ -280,3 +280,13 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   19: 432 / 2963088 / 2963088 / 13167; 29: 1176 / 24725400 / 24725400 / 71457;
   31: 1260 / 37536660 / 37536660 / 101370;
   37: 1944 / 87824088 / 87824088 / 198469.
+- H24 F-complete keeps delivering + p^3 universal extension (2026-12-07).
+  Lane-T row a=16: tested=91, irreducible=6, undecided=85, hits=0 (5665s);
+  cumulative F-irr = 14/570. Dashboard re-synced (2026-12-07T07:56:58Z:
+  A 73 rows/1660, T 16/570/14irr) + shot verified. p^3 [0,0,1]-lifts:
+  p=7: base 10584 mod-49 triples -> 3.63M Euler lifts mod 343, ALL extend;
+  p=11: base 145200 mod-121 triples -> 193.3M Euler lifts mod 1331, ALL
+  extend (stuck=mixed=0). Universal extension persists at p^3 for 7,11;
+  p=13 screen running (base 303264 mod-169 triples, ~666M lift iterations).
+  p=5 remains the SOLE structured case (125/625). i5-key artifact verified
+  behaviorally inert: fixed-key reruns reproduce all p^2 tallies exactly.
