@@ -42,3 +42,25 @@ novelty still unproven. Next: check Rathbun table text + Stoll-Testa if reachabl
   19-rule (mod 19, exact), the 17-rule (mod 17, pool incl. face/g^2, exact),
   and the trivial universal lemma (zero edge mod m always extends, since
   g^2 then equals a required-square face diagonal).
+
+## Novelty check 2026-12-07, round 2 (still NOT exhaustive; novelty unproven)
+- Rathbun "The Integer Cuboid Table" (arXiv:1705.05929, full ar5iv text read):
+  ruled OUT as a source -- it is a computational table paper (Py/F/G tables);
+  the single "modulo" occurrence is search-pruning, no residue lemmas of any kind.
+- Stoll-Testa "The surface parametrizing cuboids" (arXiv:1009.0388, full ar5iv
+  text read): ruled OUT -- K3 surfaces, Picard lattices, Brauer-Manin
+  obstruction; no prime-power residue analysis anywhere (no "125", no modular
+  obstruction content; only "modulo 2" of a canonical class and "modulo Aut(S)").
+- Sharipov program title survey (au:Sharipov AND ti:cuboid, 23 titles): no
+  prime-power or relational-modular titles; the only modular-sieve entry is
+  1601.00636 (primes 11-541, already surveyed as out-of-scope: single-equation
+  solvability mod r, not prime-power relational conditions).
+- Wikipedia perfect-cuboid constraint list (the complete documented classical
+  list): EVERY item is a single-divisor/parity condition (3, 4, 9, 5, 7, 11, 13,
+  17, 19, 29, 37, 16-parity, Korec prime-power/semiprime + 1-mod-4 on the space
+  diagonal). None conditions on 125; none is relational (s vs x^2). Our lemma is
+  outside this entire list's shape: a prime-power (5^3) relational refinement.
+- Still unpulled: Korec full text (bounds papers, different topic), Spohn tables,
+  Roberts 2010 Gazette note (3pp; guessed austms URL 404s; scope suggests it is
+  subsumed by the classical list above).
+- Verdict unchanged: NOT FOUND anywhere surveyed; novelty still unproven.
