@@ -216,3 +216,35 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   STATUS: repair correct modulo the 4+4 core (Thm 3 + (star2) 2-/3-adic
   analysis, audit still ONGOING per H13) -- lane A KEEPS RUNNING; retire only
   on a confirmed repaired version from the author or a completed 4+4 audit.
+- H21 P_au 4+4 audit: CORE VERIFIED, ONE REAL GAP (2026-12-07, reviewer: agent).
+  Machine-verified (sympy, generic coefficients + finite residue brute force):
+  (E) full chain M -> T2-factorization -> (8) -> (star2) (tests/test_pau_44core.py
+  E1-E3); Remark-1 cancellation legitimacy (E4, valuation parity); case-(C)
+  coefficient system (9)-(12) incl. odd coeffs vanishing (C1), delta=-A0 sign
+  elimination (C2), completing-square identity forcing st=0 (C3), (31)
+  factorization identity (C4), Lemma-3(iii) + II.2 gcd combinations (C5-C6).
+  EC step: E0->E model map x_E = x0+3 EXPLICITLY verified (M1; paper gives no map);
+  Delta(E0) = 5184, minimality (M2); torsion EXACTLY the 8 listed points via
+  Nagell-Lutz finite enumeration y^2|5184, no Mazur needed (M3); FULL 2-DESCENT
+  replacing the paper's Cremona/LMFDB citation: lift identities (M5-M6),
+  C_d soluble for d = 1,-1,3,-3 (M7), C'_{-1},C'_{-2} negative-definite (M8),
+  C'_2 empty over Q2 in two steps (M9a-c: e-even fails mod 8; M-even forces
+  N = 4N1 with reduced equation failing mod 8), rank formula gives r = 0 (M10).
+  tests/test_pau_44ec.py 12/12 PASS. MINOR PAPER ERROR: 2(-3,6) = (0,0), not
+  (-1,0) as printed (order-4 conclusion unaffected). TRIVIAL PATCH: p=3,d<x
+  addendum needs the x=d+1 exclusion line (valuation count kills it).
+  REAL GAP: Lemma 2, p=2, x<d branch (lines ~709-742): the "odd part of (31)
+  equals +-9D1^2" step is unjustified -- (s-t)(s+t) can carry odd primes (e.g.
+  s=5,t=1 gives 24), and the 9/-sign/square distributions across the coprime
+  factors are not exhausted (misses 9-swapped and both-negative patterns).
+  REPAIR SCAFFOLD (ours, v2 -- v1 withdrawn: the (F-k)(F+k) = 3W^2 split was
+  mis-computed, and naive triple-square endgames FAIL because 3 can straddle
+  (c,E2), e.g. s=7,t=1 gives gcd(c,E2) = 3 -- this also kills the paper's
+  odd-part claim): from (28), U=(m-n)/2,V=(m+n)/2 are coprime of opposite
+  parity with UV = 2^{2d-4}D1^2, forcing {U,V} = {r^2, 2^{2d-4}s'^2} (odd part
+  is a square; coprimality neutralizes 3 here) and (29) becomes
+  k^2 = r^4+34r^2W+W^2 with r odd, W = 2^{2d-4}s'^2. Separately the primitive
+  triple (n, 2^{d-1}D1, m) forces D1 = (st)^2 (clean necessary condition).
+  Open: close k^2 = r^4+34r^2W+W^2 (found so far: mod-5 forces W/r^2 in {0,1}
+  when 5 not dividing rW; sandwich needs W = 1). Concrete finite target. STATUS: 4+4 NOT fully verified as written;
+  lane A KEEPS RUNNING. Gates: test_pau_44core 10/10, test_pau_44ec 12/12 green.
