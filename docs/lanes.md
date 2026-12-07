@@ -87,3 +87,10 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   CLEAN verdicts: 343 true-coprime euler=2823576 extend=0 stuck=2823576 (descent theorem holds);
   169 true-coprime euler=210912 extend=16224 stuck=194688 (G0mod13 split: u==0 extends).
   mod-7 nonzero-squares cube: euler=3 stuck=3 (all-equal-squares proof confirmed by exhaustion).
+
+- H10 two prime-power lemmas PROVEN at residue level (2026-12-07, gates green):
+  (a) lemma-343-(1,1,1): 8232/8232 stuck, WITH human reduction proof (mod-7
+  all-equal-squares). (b) lemma-169-coprime: 210912 Euler all G==0 mod 13,
+  16224 extend exactly the G==0 mod 169 ones (mod-13 fact residue-proven, human
+  proof open). Both novelty-UNVERIFIED. The val(0) bug is fixed everywhere that
+  mattered; zero-edge triples all extend (universal-trivial, 169: 409825/409825).

@@ -77,3 +77,5 @@
   Gates: test_l1 17/17, test_l2 16/16, test_125 all EXIT 0 after patch.
 - Lane A: amax 5000 -> 300 (feasibility math above), cap 6, resumed at a=49.
 - Lane Q: PARKED (kill-safe, data kept). Lane T: restarted amax 40 cap 6.
+
+## Lemmas 2026-12-07: 343-(1,1,1) stuck (8232/8232 + human proof), 169-coprime (210912, G==0 mod 13; human proof open). Gates green. Novelty open.
