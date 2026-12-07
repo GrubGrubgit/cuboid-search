@@ -3,7 +3,9 @@
 Three new hunt-style projects, proposed by the assistant and accepted by the
 user. All follow the house pattern: 24/7 background sweeps, machine-gated
 claims (a test in the repo recomputes every number), a live dashboard, and a
-public GitHub mirror. Status: #1 ACTIVE, #2 and #3 PARKED.
+public GitHub mirror. Status (2026-12-07): ALL THREE ACTIVE. #1 isomer-census, #2
+genetic-code-optimality, #3 hp-protein-folding (this doc stays as the
+original proposal record).
 
 ## 1. Isomer census (ACTIVE -- own repo: isomer-census)
 
@@ -30,7 +32,7 @@ Embarrassingly parallel -- ideal background-sweep material. Dashboard: live
 histogram of random-code costs with the canonical code marked. Follow-ups:
 mitochondrial variants, alternative cost functions, codon-usage bias.
 
-## 3. Lattice protein folding, HP model (PARKED)
+## 3. Lattice protein folding, HP model (ACTIVE -- own repo: hp-protein-folding)
 
 Exhaustive 2D/3D hydrophobic-polar lattice folding: enumerate compact
 conformations for small N, find sequences with unique ground states
