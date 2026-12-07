@@ -107,3 +107,16 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   Hence every mod-13 square-Euler triple is a permutation of (1,3,9) (single orbit:
   scalings give (4,10,12)), total 13 = 0 mod 13. The 12-case exhaustion is now
   human-checkable (~10 min by hand). Lemma-169 fully proved (residue + human).
+
+- H13 literature situation (2026-12-07, Asiryan program catalogued from arXiv au:Asiryan):
+  P_au claimed FULLY irreducible (2510.07643, Oct 2025: 4+4 via (*)+2/3-adic+EC closure,
+  2+6 via divisor/discriminant, regrouping; audit ONGOING -- deep paper, honest about hard
+  branches). Q_pq claimed FULLY irreducible (2610.25319, Oct 2026, rank-one Chabauty;
+  certificates specified for reproduction; Magma-dependent). P_abu PARTIAL (2611.10012,
+  Nov 2026): 54/76 patterns excluded (37 evenness + 17 arithmetic), 22 REMAIN, full
+  irreducibility EXPLICITLY OPEN -- lane T hunts exactly the open space. Yelle 2602.00239
+  is exploratory (disclaims proof in its own intro; out of scope). Paulsen-West rank gap
+  fixed by Asiryan (unconditional); finiteness-in-square-classes explicitly not nonexistence.
+  DECISION: lanes keep running (cheap insurance + independent verification); A/Q retire
+  only if audits confirm the proofs. Lane T is now the primary hit-hunt lane (22 open
+  patterns -- read 2611.10012 for the exact survivor list next).
