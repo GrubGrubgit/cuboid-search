@@ -9,3 +9,4 @@
 ## 2026-12-07 - lemma-novelty search: no prior art (corpus + arXiv); Q_pq Cor1/2 corroborates H15 gap
 ## 2026-12-07 - F-complete lane T: normal-form audit green, measured ~1x (not 10-50x), implemented with fallback; gate green, lane T restarted
 ## 2026-12-07 - lemma-625 proven+gated (extends iff s==0 or G==0); sharpens lemma-125
+## 2026-12-07 - P_au candidate repair written (linear + 5+3, unreviewed); 625 novelty 0 hits

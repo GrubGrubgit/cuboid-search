@@ -183,3 +183,20 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   dashboard statement updated). Stuck set is not just lifts of 125-stuck keys
   ((25,100) flips by level: G=125==0 mod 125 extends, !=0 mod 625 stuck).
   p-concentration scan recorded (13 unique in full concentration). Novelty open.
+
+- H19 P_au candidate REPAIR (2026-12-07, unreviewed, ours not the author's):
+  closes the H15 gap with only the paper's own tools.
+  (A) Linear factors impossible: (t-c)|P, c!=0 => P(-c)=P(c)=0, so the distinct
+  monic primes (t-c),(t+c) both divide P, giving (t^2-c^2)|P -- an even
+  quadratic divisor with q=-c^2!=0, contradicting Lemma 4 + Cor 3. c=0 gives
+  t|P, contradicting P(0)=D=a^4u^4>0. Hence every irreducible factor has even
+  degree >= 2. (Step-0 gcd line: a common root r of non-even monic Q2,Q2(-t)
+  forces r=0 hence c=0, but c|D!=0; so Q2(-t)|H6 as claimed.)
+  (B) 5+3 impossible: P=F3*G5 monic. By (A) F3 is irreducible; tau(F3) is an
+  irreducible cubic dividing tau(P)=P, so tau(F3)|F3 or |G5 (UFD primality).
+  Equality tau(F3)=F3 forces F3 odd, i.e. t|F3, contradicting (A). So
+  G5=tau(F3)*Q2 (monic division), and P=F3*tau(F3)*Q2 is 3+3+2, excluded by
+  Prop 3(c)+Thm 7. (If G5 reducible: linear factor contra (A); quadratic factor
+  gives 3+3+2 directly.) With (A)+(B) the pattern inventory is complete and the
+  irreducibility conclusion follows. Lane A keeps running; retire only on a
+  confirmed repaired version. arXiv 625-novelty query: 0 hits (recorded).
