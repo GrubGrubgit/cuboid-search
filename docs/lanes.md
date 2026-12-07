@@ -419,3 +419,8 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   7.7M base triples mod 529 scanned: S0 class EMPTY; 3000-base NS sample,
   36.5M lifts, 0 stuck, 0 viol, ratio_status no-occurrence.
   Artifact session-home plift3_23.json; script screen_plift3_23.py (workspace scratch/).
+
+- H40 (2026-12-07): unified lift-rules note (docs/lift-rules.md): 625 +
+  2197 + p^3 theorem + dichotomy + confirmations + novelty assessment
+  (arXiv/keyword sweeps + full-text scans of 2 closest papers: no prior
+  art found; caveats noted). Plausibly new; publication needs human.
