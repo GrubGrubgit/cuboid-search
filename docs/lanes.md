@@ -341,3 +341,14 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   Proof in docs/lemma-625.md (H29 section); gate tests/test_625_human.py
   EXIT 0 (instant, F1..F4 + mod-5 analogue); test_625.py enumeration retained
   as corroboration. Novelty still unverified.
+- H30 lemma-2197 HUMAN-PROVED (2026-12-07): same shape as H29. s-shape from
+  Euler #1 alone (s QR -> 169|s or s=169s' with s' QR-or-0); t-shape trivial;
+  169-not|s case extends by unit Hensel (G=s mod 169, all 2028 units checked);
+  169|s case reduces to r+1 QR-ness with r=s'/t' in QR_13 (6 values):
+  {3->4, 9->10, 12->0} extend, {1->2, 4->5, 10->11} stuck -- the "magic set"
+  {1,4,10} is just {r QR : r+1 non-QR}, no cubic character involved (H26
+  sign-choice/cube numerology was coincidence). Proof in docs/lemma-2197.md
+  (H30 section); gate tests/test_2197_human.py EXIT 0 (F1..F4, 2028-unit
+  Hensel, 18 keys agree); test_2197.py enumeration retained as corroboration.
+  Novelty still unverified. All prime-power residue lemmas (125/625,
+  343-(1,1,1), 169-coprime, 2197) now have human proofs.

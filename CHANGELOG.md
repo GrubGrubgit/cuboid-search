@@ -11,3 +11,4 @@
 ## 2026-12-07 - lemma-625 proven+gated (extends iff s==0 or G==0); sharpens lemma-125
 ## 2026-12-07 - P_au candidate repair written (linear + 5+3, unreviewed); 625 novelty 0 hits
 ## 2026-12-07 - lemma-625 HUMAN-PROVED (s-shape from Euler+v5, sum fact, Hensel descent; gate green, enumeration now corroboration)
+## 2026-12-07 - lemma-2197 HUMAN-PROVED (s-shape from Euler+v13, unit Hensel, r+1 table; gate green, enumeration now corroboration)
