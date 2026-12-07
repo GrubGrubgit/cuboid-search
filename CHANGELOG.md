@@ -12,3 +12,4 @@
 ## 2026-12-07 - P_au candidate repair written (linear + 5+3, unreviewed); 625 novelty 0 hits
 ## 2026-12-07 - lemma-625 HUMAN-PROVED (s-shape from Euler+v5, sum fact, Hensel descent; gate green, enumeration now corroboration)
 ## 2026-12-07 - lemma-2197 HUMAN-PROVED (s-shape from Euler+v13, unit Hensel, r+1 table; gate green, enumeration now corroboration)
+## 2026-12-07 - GENERAL p^3 theorem (H29+H30 unified, mod-4 dichotomy explains H23/H24; gate green)

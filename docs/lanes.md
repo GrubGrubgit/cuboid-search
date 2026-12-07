@@ -354,3 +354,13 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   343-(1,1,1), 169-coprime, 2197) now have human proofs.
 - Ops (2026-12-07): all device procs found dead incl both sweepers (only sshd/bridge left; likely app-level kill). No data lost: jsonl intact, resume logic restarted row A-78 and row T-18 fresh. Relaunched detached (A pid 28671, T pid 28690, PPID 1, logs appended).
 - Ops cont: second wipe killed both relaunched sweepers after row A-78 (no traceback; memguard log shows swap distress but only STOP/CONT of other agents heavy procs, never kill; likely LMK/app kill). jsonl intact (verified parse). Relaunched again detached (A pid 18580, T pid 18595, PPID 1). Rows still accumulate across kills; T row 18 keeps restarting (~8h recompute at risk each wipe).
+- H31 GENERAL p^3 THEOREM (2026-12-07): H29 and H30 are one theorem. For odd p,
+  [0,0,1]-lifts mod p^3: t = p^2 t' always; p^2-not|s extends by unit Hensel;
+  p^2|s reduces to r+1 QR-ness with r = s'/t'. Dichotomy: p == 3 mod 4 gives
+  universal extension occurrence-free (s == 0 mod p needs -1 QR) -- explains
+  H23/H24 with no new computation; p == 1 mod 4 structured with stuck sets
+  5:{1}, 13:{1,4,10}, 17:{2,4,9,13}, 29:{1,7,9,13,16,20,25} (conditional on
+  p^2|s occurrence; witnessed for 5, 13). Predicts 17^3 pattern (screen not
+  run). Proof in docs/lemma-p3-general.md; gate tests/test_p3_general.py
+  EXIT 0 (7 primes, dichotomy, tables, 18-key witness; instant). Pair-statement
+  need not lift to p^4. Novelty unverified.
