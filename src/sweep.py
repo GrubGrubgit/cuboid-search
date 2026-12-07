@@ -90,6 +90,14 @@ def scan_row(lane, a, ufactor, primes, slow, max_subsets=None):
                              "evidence": {"via": "half-degree",
                                           "half_via": ev.get("via"),
                                           "factors": [G2, H2], "check": True}}
+            elif lane == "T" and rh["verdict"] == "irreducible":
+                # H17 F-complete (lane T only): the audited P_abu normal form
+                # gives P reducible => F reducible, so F irreducible => P
+                # irreducible. Lanes A/Q keep the fallback (no such theorem).
+                r = {"verdict": "irreducible",
+                     "evidence": {"via": "half-degree-irreducible",
+                                  "half_via": rh["evidence"].get("via"),
+                                  "half_p": rh["evidence"].get("p")}}
         if r is None:
             r = poly.classify(f, primes=primes, max_subsets=max_subsets)
         if r["verdict"] == "reducible":

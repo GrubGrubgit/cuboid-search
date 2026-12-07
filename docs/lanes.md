@@ -158,3 +158,20 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   diagonal 125). Status stays novelty-UNVERIFIED (a negative can't be proven), with
   no conflicts found. Note: Q_pq paper's Cor 1/2 (no linear/quadratic factor) shows
   complete irreducibility proofs MUST handle linear patterns -- corroborates H15 gap.
+
+- H17 F-complete for lane T: AUDIT GREEN + MEASURED + IMPLEMENTED (2026-12-07):
+  P_abu normal form fully audited (valuations/quadratics/reflection lemmas,
+  real-root identity+derivative verified, 2-adic local alternative in all three
+  cases incl. gapvals/nonsplit/Wnorm derivations, obligatory factor,
+  globalization; sympy-verified: special values, unitcoeffs, Q/RB/H/T ids).
+  Consequence P-reducible <=> F-reducible proved from the theorem; holds on the
+  lane-T domain (positive pairwise-distinct integers; guards gate-tested).
+  MEASUREMENT killed the 10-50x hope: F-cost ~= P-cost (0.9-1.5x; the subset-cap
+  search dominates, not degree). But F is MORE decisive (small-a: 6/30 F-decisive
+  vs 0/30 P; (15,28,30): F-irreducible in 58s where full-P undecided in 61s).
+  Implemented fallback-preserving mapping (F-red => lift+HIT verified by pmul;
+  F-irr => P-irr; F-und => full P classify): recall-dominant, cost ~1-2x/row.
+  New gate tests/test_fcomplete.py green (agreement zero-contradiction, lift
+  round-trips, domain guards, smoke); test_l1/test_l2 still green. Lane T
+  restarted on new code (partial row-15 lost, rows 1-14 kept via jsonl).
+  H14 strategic note corrected: F-complete value is decisiveness, not speed.
