@@ -1,0 +1,19 @@
+PASS euler-240-252-275
+PASS not-perfect-240-252-275
+PASS not-euler-1-2-3
+PASS euler-brick-fails-div19 one-edge-div19
+PASS crafted-triple-passes-edge-rules
+PASS integer-roots
+PASS exact-division
+PASS reducible-by-root
+PASS x4+1-honest-undecided undecided
+PASS P_au-shape [16, 0, -72, 0, 1, 0, 18, 0, 1]
+PASS Q_pq-shape [-1024, 0, 1920, 0, 2140, 0, 905, 0, 90, 0, 1]
+PASS P_abu-shape (13, 1296)
+PASS sweep-P_au(1,2) undecided
+PASS sweep-Q_pq(1,2) undecided
+PASS sweep-P_abu(1,2,3) undecided
+instance-ms 115
+smoke15 {'undecided': 15} 0.07 s 225.6 /s
+PASS smoke15-no-reducible-claim {'undecided': 15}
+FAILURES: none
