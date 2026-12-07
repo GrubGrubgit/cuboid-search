@@ -59,3 +59,7 @@
 - Lane A live (12 primes); lane Q launching (8 primes, cheaper per instance).
 - Lane A note: ~1.6 s/instance at a~40, slowing as coeffs grow; amax 5000 is a
   multi-week run at this curve -- acceptable for 24/7, will retune if needed.
+
+## L2 all lanes green 2026-12-07 (proven, 16/16 incl. lane T)
+- Lane T (P_abu triples, conjecture 3) smoke: 4 rows, 9 triples exact coverage.
+- Live: A (12 primes), Q (8 primes), T launching (6 primes, amax 40).
