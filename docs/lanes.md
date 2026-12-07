@@ -248,3 +248,13 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   Open: close k^2 = r^4+34r^2W+W^2 (found so far: mod-5 forces W/r^2 in {0,1}
   when 5 not dividing rW; sandwich needs W = 1). Concrete finite target. STATUS: 4+4 NOT fully verified as written;
   lane A KEEPS RUNNING. Gates: test_pau_44core 10/10, test_pau_44ec 12/12 green.
+# H22 p-inventory (fresh screen 2026-12-07; SUPERSEDES vague lore lines):
+# precise defs: Euler triple = all three face sums QR mod m; G = a^2+b^2+c^2;
+# extendable[G] = count with G also QR; coprime = not all coords 0 mod m.
+# Findings: no prime-level lemma-shaped concentration (every QR occurs as an
+# Euler G for all 10 moduli; the "never" lists are exactly occurring non-QR,
+# hence automatic). euler-coprime = euler_total - 1 everywhere (only (0,0,0)
+# is non-coprime). Real lemma-hunt remains p^2 lifts of (0,0,0)-type classes
+# (125/169/625 pattern). Old lore ("3,5,11 coprime-Euler EMPTY", "13 unique
+# full concentration at 0", "7,19,31 zero=0") irreproducible under natural
+# definitions -- WITHDRAWN, replaced by the table below.
