@@ -200,3 +200,19 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   gives 3+3+2 directly.) With (A)+(B) the pattern inventory is complete and the
   irreducibility conclusion follows. Lane A keeps running; retire only on a
   confirmed repaired version. arXiv 625-novelty query: 0 hits (recorded).
+- H20 P_au repair REVIEWED + MACHINE-VERIFIED (2026-12-07, reviewer: agent):
+  H19(B) wording CORRECTED: tau(F3)=F3 forces F3 EVEN (not "odd" as written);
+  contradiction is degree-parity (an even cubic is impossible: t^3 coefficient
+  1 never vanishes). Substance all SOUND: (A) distinct monic prime linears
+  multiply (UFD lemma) to t^2-c^2, killed by Lemma 4 + Cor 3 (paper's own,
+  H15-verified); c=0 killed by P(0)=D>0 (Remark 3); monic/Gauss + even/monic/
+  primitive premises are the paper's own setup (p.1). (B) tau-automorphism +
+  primality in Z[t] + monic division all check; G5-reducible sub-case complete
+  (no linears => 2+3 split => 3+3+2); G5-irreducible sub-case forces
+  tau(F3)|F3, impossible. Step-0 gcd line verified (common root forces r=0,
+  c=0, contra c|D!=0). Post-(A) inventory machine-enumerated complete
+  (2+6, 5+3, 4+4, 4+2+2, 3+3+2, 2^4 + [8] goal). New gate
+  tests/test_pau_repair.py 7/7 PASS EXIT 0 (generic-coefficient sympy).
+  STATUS: repair correct modulo the 4+4 core (Thm 3 + (star2) 2-/3-adic
+  analysis, audit still ONGOING per H13) -- lane A KEEPS RUNNING; retire only
+  on a confirmed repaired version from the author or a completed 4+4 audit.
