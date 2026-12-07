@@ -23,6 +23,17 @@ Any Euler brick with 5-adic pattern (0,0,1) whose mod-125 reduction has
 s == x^2 (mod 125) is not a perfect cuboid. Rules out 25% of the (0,0,1)
 residue class (12000/48060).
 
+
+## Novelty check 2026-12-07 (surveyed, NOT exhaustive)
+Searched: Wikipedia Euler-brick/perfect-cuboid refs; arXiv ti:cuboid (141 titles,
+skimmed); Sharipov program (23 papers, 2 full texts: 1108.5348 irreducibility,
+1601.00636 mod-primes sieve). The sieve runs over PRIMES 11..541 testing single
+equation solvability mod r -- prime-power relational conditions (125, s vs x^2)
+are outside its scope. The classical modular list is all single-divisor rules.
+Not individually checked: Korec I/II, Spohn, Roberts, Stoll-Testa, Butler search,
+Kraitchik tables, Rathbun full text. Verdict: NOT FOUND in surveyed literature;
+novelty still unproven. Next: check Rathbun table text + Stoll-Testa if reachable.
+
 ## Evidence
 - tests/test_125.py EXIT 0 (this file is the proof; rerun it).
 - Discovery trail: laneC scans (docs) -> mod-125 gap 12000 -> valuation split

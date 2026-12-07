@@ -28,19 +28,49 @@ def load_done(path):
         pass
     return done
 
-def scan_row(a, ufactor, primes, slow):
+
+def lane_pairs(lane, a, ufactor):
+    if lane in ("A", "Q"):
+        for u in range(a + 1, ufactor * a + 1):
+            yield (a, u)
+    else:
+        for b in range(a + 1, ufactor * a + 1):
+            for u in range(b + 1, ufactor * a + 1):
+                yield (a, b, u)
+
+def lane_instance(lane, key):
+    if lane == "A":
+        a, u = key
+        if math.gcd(a, u) != 1:
+            return None
+        return ("P_au(%d,%d)" % (a, u), poly.P_au(a, u))
+    if lane == "Q":
+        p, q = key
+        if math.gcd(p, q) != 1:
+            return None
+        return ("Q_pq(%d,%d)" % (p, q), poly.Q_pq(p, q))
+    a, b, u = key
+    if math.gcd(math.gcd(a, b), u) != 1:
+        return None
+    if a == b or b == u or a == u or b * u == a * a or a * u == b * b:
+        return None
+    return ("P_abu(%d,%d,%d)" % (a, b, u), poly.P_abu(a, b, u))
+
+def scan_row(lane, a, ufactor, primes, slow):
     tested = irr = und = 0
     hits = []
     t0 = time.time()
-    for u in range(a + 1, ufactor * a + 1):
+    for key in lane_pairs(lane, a, ufactor):
         if stop:
             return None
-        if math.gcd(a, u) != 1:
+        inst = lane_instance(lane, key)
+        if inst is None:
             continue
+        name, f = inst
         tested += 1
-        r = poly.classify(poly.P_au(a, u), primes=primes)
+        r = poly.classify(f, primes=primes)
         if r["verdict"] == "reducible":
-            hits.append({"a": a, "u": u, "evidence": r["evidence"]})
+            hits.append({"key": name, "evidence": r["evidence"]})
         elif r["verdict"] == "irreducible":
             irr += 1
         else:
@@ -55,11 +85,14 @@ def main():
     ap.add_argument("--amax", type=int, default=500)
     ap.add_argument("--ufactor", type=int, default=2)
     ap.add_argument("--outdir", default="progress")
-    ap.add_argument("--tag", default="laneA")
+    ap.add_argument("--tag", default=None)
+    ap.add_argument("--lane", default="A", choices=["A", "Q", "T"])
     ap.add_argument("--slow", type=float, default=0.0)
     ap.add_argument("--primes", default=",".join(map(str, poly.PRIMES)))
     args = ap.parse_args()
     os.makedirs(args.outdir, exist_ok=True)
+    if args.tag is None:
+        args.tag = "lane" + args.lane
     jl = os.path.join(args.outdir, args.tag + ".jsonl")
     st = os.path.join(args.outdir, args.tag + ".state")
     primes = tuple(int(x) for x in args.primes.split(",") if x)
@@ -72,9 +105,10 @@ def main():
             break
         if a in done:
             continue
-        row = scan_row(a, args.ufactor, primes, args.slow)
+        row = scan_row(args.lane, a, args.ufactor, primes, args.slow)
         if row is None:
             break
+        row[chr(112)+chr(114)+chr(105)+chr(109)+chr(101)+chr(115)] = len(primes)
         out.write(json.dumps(row) + "\n")
         out.flush()
         os.fsync(out.fileno())
@@ -83,11 +117,11 @@ def main():
         with open(st, "w") as fh:
             fh.write(json.dumps({"next_a": a + 1, "amax": args.amax, "tested": total,
                                  "elapsed": round(time.time() - t_all, 1)}) + "\n")
-        print("row a=%d tested=%d irr=%d und=%d hits=%d %.1fs" % (
+        print("row %s a=%d tested=%d irr=%d und=%d hits=%d %.1fs" % (args.lane,
             a, row["tested"], row["irreducible"], row["undecided"],
             len(row["hits"]), row["seconds"]), flush=True)
         for h in row["hits"]:
-            print("HIT reducible P_au(%d,%d) factors=%s" % (h["a"], h["u"], h["evidence"]["factors"]), flush=True)
+            print("HIT reducible %s factors=%s" % (h["key"], h["evidence"]["factors"]), flush=True)
     out.close()
     print("sweep done-or-stopped tested=%d elapsed=%.1fs" % (total, time.time() - t_all), flush=True)
 

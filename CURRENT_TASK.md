@@ -52,3 +52,10 @@
   exactly (25,25),(100,100) with v5(g^2)=1. Gate tests/test_125.py EXIT 0.
   Docs: docs/lemma-125.md + docs/lanes.md. Literature check still open.
 - Lane A sweep still running (PID 18680); no reducible hits so far.
+
+## L2 extended 2026-12-07 (proven)
+- sweep.py generalized: lanes A (P_au), Q (Q_pq), T (P_abu, parked: triples).
+- Gate 12/12 incl. lane-Q smoke + resume-no-dup (tests/test_l2.py EXIT 0).
+- Lane A live (12 primes); lane Q launching (8 primes, cheaper per instance).
+- Lane A note: ~1.6 s/instance at a~40, slowing as coeffs grow; amax 5000 is a
+  multi-week run at this curve -- acceptable for 24/7, will retune if needed.
