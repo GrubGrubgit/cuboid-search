@@ -70,3 +70,10 @@
   execute_js worker (atob, workspace fs) -> src/data/summary.json. Manual per sync;
   page shows snapshot age honestly. Re-sync: rerun summary.py, cp, bridge, refresh.
 - Shot: workspace scratch/shots/dashboard.png (3 cards, no errors).
+
+## Retune 2026-12-07 (proven, deployed, committed)
+- Kernel: poly.classify gains max_subsets (budgeted Hensel, smallest-degree
+  first); sweep.py gains --max-subsets, records subset_cap per row.
+  Gates: test_l1 17/17, test_l2 16/16, test_125 all EXIT 0 after patch.
+- Lane A: amax 5000 -> 300 (feasibility math above), cap 6, resumed at a=49.
+- Lane Q: PARKED (kill-safe, data kept). Lane T: restarted amax 40 cap 6.

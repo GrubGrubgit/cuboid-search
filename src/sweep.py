@@ -56,7 +56,7 @@ def lane_instance(lane, key):
         return None
     return ("P_abu(%d,%d,%d)" % (a, b, u), poly.P_abu(a, b, u))
 
-def scan_row(lane, a, ufactor, primes, slow):
+def scan_row(lane, a, ufactor, primes, slow, max_subsets=None):
     tested = irr = und = 0
     hits = []
     t0 = time.time()
@@ -68,7 +68,7 @@ def scan_row(lane, a, ufactor, primes, slow):
             continue
         name, f = inst
         tested += 1
-        r = poly.classify(f, primes=primes)
+        r = poly.classify(f, primes=primes, max_subsets=max_subsets)
         if r["verdict"] == "reducible":
             hits.append({"key": name, "evidence": r["evidence"]})
         elif r["verdict"] == "irreducible":
@@ -89,6 +89,7 @@ def main():
     ap.add_argument("--lane", default="A", choices=["A", "Q", "T"])
     ap.add_argument("--slow", type=float, default=0.0)
     ap.add_argument("--primes", default=",".join(map(str, poly.PRIMES)))
+    ap.add_argument("--max-subsets", type=int, default=None)
     args = ap.parse_args()
     os.makedirs(args.outdir, exist_ok=True)
     if args.tag is None:
@@ -105,10 +106,11 @@ def main():
             break
         if a in done:
             continue
-        row = scan_row(args.lane, a, args.ufactor, primes, args.slow)
+        row = scan_row(args.lane, a, args.ufactor, primes, args.slow, args.max_subsets)
         if row is None:
             break
         row[chr(112)+chr(114)+chr(105)+chr(109)+chr(101)+chr(115)] = len(primes)
+        row["subset_cap"] = args.max_subsets
         out.write(json.dumps(row) + "\n")
         out.flush()
         os.fsync(out.fileno())

@@ -286,7 +286,7 @@ def mignotte_lift_bound(f):
 
 PRIMES = (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37)
 
-def classify(f, primes=PRIMES):
+def classify(f, primes=PRIMES, max_subsets=None):
     f = strip([int(c) for c in f])
     assert f[-1] == 1, "kernel handles monic polys"
     d = deg(f)
@@ -314,10 +314,17 @@ def classify(f, primes=PRIMES):
                     "evidence": {"via": "irreducible-mod-prime", "p": p}}
         r = len(facs)
         idx = list(range(r))
+        cands = []
         for k in range(1, r):
             for S in combinations(idx, k):
-                if sum(deg(facs[i]) for i in S) > d // 2:
+                ds = sum(deg(facs[i]) for i in S)
+                if ds > d // 2:
                     continue
+                cands.append((ds, len(S), S))
+        cands.sort(key=lambda t: (t[0], t[1]))
+        if max_subsets:
+            cands = cands[:max_subsets]
+        for _ds, _n, S in cands:
                 G0 = fp_norm(pmul_list([facs[i] for i in S]), p)
                 H0, rem = fp_divmod(fp_norm(f, p), G0, p)
                 if not is_zero(rem):
@@ -338,7 +345,7 @@ def classify(f, primes=PRIMES):
                     return {"verdict": "reducible",
                             "evidence": {"via": "hensel-subset", "p": p, "subset": list(S),
                                        "factors": [Gcand, _q], "check": True}}
-    return {"verdict": "undecided", "evidence": {"primes": tried}}
+    return {"verdict": "undecided", "evidence": {"primes": tried, "subset_cap": max_subsets}}
 
 # ---------- cuboid-conjecture instance generators (ascending coeffs) ----------
 def P_au(a, u):

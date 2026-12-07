@@ -1,2 +1,3 @@
 ## 2026-12-07 — project seeded: L0 recon (bounds/bench/lanes), constitution adopted, L1 kernel next
 ## 2026-12-07 — L3 candidate lemma-125 (residue-proven, novelty open) + lane A live
+## 2026-12-07 — retune: budgeted Hensel (cap 6), A amax 300, Q parked, T kept (all gates green)
