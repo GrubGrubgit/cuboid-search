@@ -384,3 +384,9 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   1-2 lines given monicity, gcd=1, H+- not in Q[t]). Verdict: plausibly
   complete, Magma-dependent rank claim unreproduced by us -- lane A KEEPS
   RUNNING (cheap insurance). Retire A only after independent EC recomputation.
+
+- H33 (2026-12-07): 11768v4 rank-0 REPRODUCED without Magma -- full 2-descent
+  (docs/lemma-11768-rank0.md): B=1 kills E' side (C'_-1 dead mod 3), negatives
+  die over R, {1,2,3,6} exhibited via (9,0),(8,0),(12,12),(6,6); rank formula
+  gives r=0. Gate tests/test_11768_rank0.py EXIT 0 (15 checks) + torsion gate
+  re-green. Last black-box link gone; lane A still RUNNING (insurance kept).
