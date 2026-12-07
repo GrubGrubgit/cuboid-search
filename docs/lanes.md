@@ -364,3 +364,23 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   run). Proof in docs/lemma-p3-general.md; gate tests/test_p3_general.py
   EXIT 0 (7 primes, dichotomy, tables, 18-key witness; instant). Pair-statement
   need not lift to p^4. Novelty unverified.
+- H32 17^3 prediction CONFIRMED (2026-12-07): targeted screen (all 289^3 base
+  triples scanned; 26112 s==0 bases fully lifted = 67.9M Euler lifts; 3000 NS
+  bases spot-sampled = 14.7M lifts, 0 stuck). Stuck keys exactly 32
+  (8 t'-values x predicted ratios {2,4,9,13}); ratios match; 0 violations;
+  uniform key weights. Script scratch/screen_plift3_17.py (resume-safe, kept
+  in workspace); artifact session-home plift3_17.json. H31's predicted pattern
+  confirmed; the rule itself needed no enumeration.
+- Novelty sweep #2 (2026-12-07, arXiv API): "perfect cuboid"+Hensel/prime-power
+  = 0 hits; "Euler brick"+residue/Hensel/obstruction = 2 hits, both Peschmann
+  (elliptic-quotient and exponent-one-blocker machinery -- different kind of
+  obstruction, no overlap). Asiryan 12 entries reviewed: 2510.07643v2 abstract
+  unchanged (our gap/repair standing); NEW 2510.11768v4 (Nov 2026) claims full
+  P_au irreducibility via Q(sqrt2) + rank-0 EC (independent route, see audit);
+  2609.38650v2 (Dec 2026) finiteness/density (no overlap). Novelty still clean.
+- 11768v4 mini-audit (2026-12-07): K-irreducibility chain complete modulo Magma
+  computations (discriminant -> C(Q) rank-0/torsion-8 + evenness Remark 3);
+  S7 UFD step terse but fillable (degree x K-split case analysis all die in
+  1-2 lines given monicity, gcd=1, H+- not in Q[t]). Verdict: plausibly
+  complete, Magma-dependent rank claim unreproduced by us -- lane A KEEPS
+  RUNNING (cheap insurance). Retire A only after independent EC recomputation.

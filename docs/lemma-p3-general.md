@@ -37,3 +37,14 @@ excluded (Hensel needs `2y` a unit).
 Status: THEOREM PROVED (gate `tests/test_p3_general.py` EXIT 0: 7 primes,
 dichotomy, r+1 tables, 18-key witness; instant). H29/H30 are corollaries;
 their enumerations stay as occurrence corroboration. Novelty unverified.
+
+# 17^3 CONFIRMATION (2026-12-07) -- prediction verified
+
+Targeted screen `scratch/screen_plift3_17.py` (kept in workspace; resume-safe):
+scanned all 289^3 base triples (1,357,824 Euler [0,0,1]-class, of which 26,112
+with s == 0 mod 289); lifted every s==0 base fully (17^3 lifts each =
+67,917,312 Euler lifts); spot-sampled 3,000 other bases (14,739,000 lifts).
+Result: stuck keys exactly 32 = 8 t'-values x {2,4,9,13}; stuck ratios
+exactly {2,4,9,13} ("match"); 0 violations of the H31 rule anywhere; 0 stuck
+keys in the spot sample (all extend, as predicted); uniform key weights.
+Artifact: session-home plift3_17.json. The predicted 17^3 pattern is real.
