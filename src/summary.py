@@ -34,6 +34,7 @@ for tag in ("laneA", "laneQ", "laneT"):
                           "irreducible": irr, "undecided": und}
 out["lemma125"] = {"statement": "mod-125 (0,0,1): extends iff s==0 or G==0", "status": "computationally proven, novelty unverified"}
 out["lemma625"] = {"statement": "mod-625 (0,0,1): extends iff s==0 or G==0", "status": "computationally proven (3.3M lifts), novelty unverified"}
+out["lemma2197"] = {"statement": "mod-2197 (0,0,1): stuck iff 169|s and (s/169)(t/169)^-1 mod 13 in {1,4,10}", "status": "computationally proven (654.9M lifts, 18 keys), novelty unverified"}
 path = os.path.join(base, "summary.json")
 tmp = path + ".tmp"
 fh = open(tmp, "w")
