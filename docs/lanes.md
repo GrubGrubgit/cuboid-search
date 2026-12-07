@@ -301,3 +301,20 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   this becomes lemma-2197 (computationally proven, novelty open).
   p = 5 remains special at level 2; p = 13 is the first structured case
   at level 3 (7, 11 universal at level 3: 3.63M / 193.3M lifts, all extend).
+- H26 lemma-2197 GATED (mod-2197 [0,0,1]-lift obstruction, p=13; 2026-12-07).
+- Harvest `screen_plift3d.py`: 303264 mod-169 [0,0,1] base -> 654.9M Euler
+  lifts mod 2197: extend 649.2M, exactly 18 stuck keys, mixed 0
+  (artifact `plift3d_13.json`, md5 326bce035fdbedc940006ebeb8b6fca9). All 18 keys surfaced in first
+  20k base triples (heavy keys appear early).
+- Stuck keys (s,t): (1690,169),(676,169),(169,169),(507,676),(676,676),
+  (169,676),(1690,1521),(2028,1521),(1521,1521),(507,507),(676,507),
+  (2028,507),(507,2028),(2028,2028),(1521,2028),(1690,1690),(169,1690),
+  (1521,1690).
+- Rule (biconditional): t=169t' always (v=1 coord); stuck IFF 169|s AND
+  (s/169)(t/169)^-1 mod 13 in {1,4,10}. s',t' range over all nonzero QR mod 13,
+  3 s'-values per t', ratio set identical in all 6 groups; G/169 always non-QR.
+- Gate `tests/test_2197.py plift3d_13.json` EXIT 0 (counts + set equality +
+  ratio rule + independent in-test re-enumeration of every 503rd base triple,
+  ~1.3M lifts, both directions). Doc `docs/lemma-2197.md`.
+- Human proof OPEN. p=13 = first structured case at level 3 (7, 11 universal;
+  p=5 special at level 2). Cubic-character explanation suspected (13 = 1 mod 3).
