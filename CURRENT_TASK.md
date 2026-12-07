@@ -83,3 +83,5 @@
 ## H11/H12 2026-12-07: T amax->20 (doubling curve); lemma-169 HUMAN PROOF (orbit argument).
 
 ## H12b/H13 2026-12-07: lemma-343-coprime doc; Asiryan program catalogued; lanes stand.
+
+## H14 2026-12-07: half-degree prefilter deployed (gate green); F-complete path pending audit.

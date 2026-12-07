@@ -120,3 +120,14 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   DECISION: lanes keep running (cheap insurance + independent verification); A/Q retire
   only if audits confirm the proofs. Lane T is now the primary hit-hunt lane (22 open
   patterns -- read 2611.10012 for the exact survivor list next).
+
+- H14 half-degree prefilter DEPLOYED (2026-12-07, sound unconditionally): every lane
+  poly is even, P(t)=F(t^2); sweep tries classify(F) first (quartic/quintic/sextic,
+  cheap), and only a reducible verdict propagates (lifted factors verified by
+  multiplication; x^4+4 trap respected: F-irreducible never promotes). Fallback to
+  full classify preserves recall exactly. Gate test_l2 green after patch.
+  Strategic note (Asiryan 2611.10012 normal form, PENDING audit): their normal form
+  gives P-reducible ⟺ F-reducible for P_abu (every factorization has an even piece;
+  if P factors, F gets a proper factor). If the audit confirms, full degree-12
+  classify can be REPLACED by the sextic check (10-50x cheaper) -- lane T would
+  deepen enormously. Same shape may hold for A/Q via their papers.

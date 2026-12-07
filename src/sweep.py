@@ -68,7 +68,30 @@ def scan_row(lane, a, ufactor, primes, slow, max_subsets=None):
             continue
         name, f = inst
         tested += 1
-        r = poly.classify(f, primes=primes, max_subsets=max_subsets)
+        # Half-degree prefilter (elementary, unconditional): P(t) = F(t^2), so any
+        # factor of the half-degree F lifts to a factor of P by x -> t^2. Only the
+        # reducible verdict propagates (x^4+4 trap: F irred. says nothing about P).
+        r = None
+        fh = f[0::2]
+        if len(fh) > 1 and fh[-1] == 1:
+            rh = poly.classify(fh, primes=primes, max_subsets=max_subsets)
+            if rh["verdict"] == "reducible":
+                ev = rh["evidence"]
+                facs = ev.get("factors")
+                if facs and len(facs) == 2:
+                    G2 = [0] * (2 * len(facs[0]) - 1)
+                    H2 = [0] * (2 * len(facs[1]) - 1)
+                    for i, c in enumerate(facs[0]):
+                        G2[2 * i] = c
+                    for i, c in enumerate(facs[1]):
+                        H2[2 * i] = c
+                    if poly.pmul(G2, H2) == poly.strip(f):
+                        r = {"verdict": "reducible",
+                             "evidence": {"via": "half-degree",
+                                          "half_via": ev.get("via"),
+                                          "factors": [G2, H2], "check": True}}
+        if r is None:
+            r = poly.classify(f, primes=primes, max_subsets=max_subsets)
         if r["verdict"] == "reducible":
             hits.append({"key": name, "evidence": r["evidence"]})
         elif r["verdict"] == "irreducible":
