@@ -290,3 +290,14 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   p=13 screen running (base 303264 mod-169 triples, ~666M lift iterations).
   p=5 remains the SOLE structured case (125/625). i5-key artifact verified
   behaviorally inert: fixed-key reruns reproduce all p^2 tallies exactly.
+- H25 NEW prime-power obstruction CANDIDATE at mod 2197 (2026-12-07).
+  plift3 p=13: base 303264 mod-169 [0,0,1] Euler triples -> 654.9M Euler
+  lifts mod 2197: extend 649.2M, STUCK KEYS = 18, MIXED = 0. First
+  non-universal [0,0,1]-lift outside p = 5: keys perfectly separate
+  extend/stuck (no mixing), but the 625-rule (extends iff s==0 or G==0)
+  does NOT fit here (645M viol). Key-capture rerun launched
+  (~/screen_plift3b.py -> plift3b_13.json, ~45 min) to dump the 18 stuck
+  keys and fit the true biconditional; gate to follow. If the rule is clean,
+  this becomes lemma-2197 (computationally proven, novelty open).
+  p = 5 remains special at level 2; p = 13 is the first structured case
+  at level 3 (7, 11 universal at level 3: 3.63M / 193.3M lifts, all extend).
