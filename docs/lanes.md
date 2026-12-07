@@ -403,3 +403,8 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   (docs/lemma-11768-isom.md: I, J, E0, linear change, discriminants,
   j = 1556068/81 both sides, six C(Q) points, 2+6 = 8 count; gate 17
   checks). Only phi's abstract existence (textbook adjunction) is cited.
+
+- H37 (2026-12-07): 25319v2 audit MAPPED (docs/audit-25319v2.md). Gated:
+  C->C0 iso, disc, h factor, C(F3), C(Q) points, P_s values, identity (26);
+  gate 12 checks green. Rank bound + Coleman integrals stay Magma-certified.
+  Lane Q NOT retired -- keeps sweeping.
