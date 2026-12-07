@@ -63,3 +63,10 @@
 ## L2 all lanes green 2026-12-07 (proven, 16/16 incl. lane T)
 - Lane T (P_abu triples, conjecture 3) smoke: 4 rows, 9 triples exact coverage.
 - Live: A (12 primes), Q (8 primes), T launching (6 primes, amax 40).
+
+## L4 DONE 2026-12-07 (proven: 3 cards render, snapshot timestamp live, shot verified)
+- Dashboard generator live in workspace (6cyb8gl8ow index.html + src/data/summary.json).
+- Sync path: src/summary.py -> ~/cuboid-summary.json -> __tdBox.read (base64) ->
+  execute_js worker (atob, workspace fs) -> src/data/summary.json. Manual per sync;
+  page shows snapshot age honestly. Re-sync: rerun summary.py, cp, bridge, refresh.
+- Shot: workspace scratch/shots/dashboard.png (3 cards, no errors).
