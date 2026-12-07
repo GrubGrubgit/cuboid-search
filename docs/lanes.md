@@ -131,3 +131,18 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   if P factors, F gets a proper factor). If the audit confirms, full degree-12
   classify can be REPLACED by the sextic check (10-50x cheaper) -- lane T would
   deepen enormously. Same shape may hold for A/Q via their papers.
+
+- H15 P_au audit: 2+6 CORE VERIFIED, CONCLUSION HAS COMPLETENESS GAP (2026-12-07):
+  Sec 6 Steps 1-2 (Lemma 4 even-quadratic criterion + discriminant 32D^2q^2 with odd
+  2-adic valuation => nonsquare => no integer A0) verified by hand AND sympy
+  (form-OK, disc-OK). Step 0 (non-even quadratic regroups to 4+4) sound modulo a
+  one-line gcd justification the paper omits (common root of Q2,Q2(-t) forces c=0,
+  contradicting D = a^4u^4 > 0). BUT Sec 7/8 overclaim completeness: Prop 3 lists
+  only 2+2+4, 2^4, 3+3+2; MISSING (A) every linear-factor pattern (1+7, 1+1+6,
+  1+3+4, ...) and (B) 5+3, which does NOT regroup to 2+6 by mere grouping.
+  Both repairable with the paper's own tools: (A) (t-c)|P with c!=0 gives
+  (t^2-c^2)|P, contradicting Lemma 4 + Cor 3 for all nonzero q; c=0 contradicts
+  D>0. (B) 5+3: after (A) the cubic factor is irreducible, and the tau-dichotomy
+  forces a 3+3+2 pattern (Prop 3c) or an even cubic (impossible). DECISION: lane A
+  keeps running (P_au irreducibility unproven as written); retire A only if a
+  repaired version is confirmed. No HITs anywhere; all sweeps undecided-so-far.

@@ -5,3 +5,4 @@
 ## 2026-12-07 — T amax 20; lemma-169 human proof (orbit of (1,3,9))
 ## 2026-12-07 — lemma-343-coprime doc; literature review (Asiryan A/Q/T status)
 ## 2026-12-07 — half-degree prefilter in sweep (sound, gate green)
+## 2026-12-07 - P_au audit: 2+6 core verified (sympy), conclusion has repairable completeness gap (5+3 + linear patterns missing); lane A stays
