@@ -395,3 +395,11 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   11768v4 chain fully independent + own 4+4 repair complete), so the insurance
   sweep ends at row 88 (2368 tested, 0 irr, 0 hits). Final state preserved in
   progress/laneA.jsonl + laneA.state; sweeper SIGKILLed, lane T continues.
+
+- H35+H36 (2026-12-07): 11768v4 audit CLOSED. H35 fills the S7 UFD step
+  (docs/lemma-11768-S7-descent.md: monic-subproduct descent lemma, Lemma 1
+  product/conjugacy/non-rationality + Lemma 2 resultants; gate 18 checks).
+  H36 verifies every computable number in the C->E chain
+  (docs/lemma-11768-isom.md: I, J, E0, linear change, discriminants,
+  j = 1556068/81 both sides, six C(Q) points, 2+6 = 8 count; gate 17
+  checks). Only phi's abstract existence (textbook adjunction) is cited.
