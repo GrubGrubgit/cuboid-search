@@ -6,3 +6,4 @@
 ## 2026-12-07 — lemma-343-coprime doc; literature review (Asiryan A/Q/T status)
 ## 2026-12-07 — half-degree prefilter in sweep (sound, gate green)
 ## 2026-12-07 - P_au audit: 2+6 core verified (sympy), conclusion has repairable completeness gap (5+3 + linear patterns missing); lane A stays
+## 2026-12-07 - lemma-novelty search: no prior art (corpus + arXiv); Q_pq Cor1/2 corroborates H15 gap

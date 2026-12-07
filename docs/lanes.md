@@ -146,3 +146,15 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   forces a 3+3+2 pattern (Prop 3c) or an even cubic (impossible). DECISION: lane A
   keeps running (P_au irreducibility unproven as written); retire A only if a
   repaired version is confirmed. No HITs anywhere; all sweeps undecided-so-far.
+
+- H16 lemma-novelty search (2026-12-07): no prior art found. Local corpus grep for
+  169/343/125/obstruction/Hensel: only hit is Sharipov's mod-primes SEARCH SIEVE
+  (bit tables mod 11..541 for Q_pq solvability -- a hunt accelerator, not a proved
+  prime-power obstruction). Wiki results are all first-degree DIVISIBILITY type
+  (edges divisible by 3/4/5/7/11/19; edge-or-diagonal by 13/17/29/37) -- ours are
+  prime-power RESIDUE/LIFT obstructions (125/343/169), a different kind of claim.
+  arXiv API: "Euler brick"+169 -> 0 hits; "perfect cuboid"+(343|"prime power") -> 0;
+  "Euler brick"+(125|Hensel) -> 1 false positive (parametric generator mentioning
+  diagonal 125). Status stays novelty-UNVERIFIED (a negative can't be proven), with
+  no conflicts found. Note: Q_pq paper's Cor 1/2 (no linear/quadratic factor) shows
+  complete irreducibility proofs MUST handle linear patterns -- corroborates H15 gap.
