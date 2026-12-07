@@ -331,3 +331,13 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   no solutions (corroboration). Lemma 2 HOLDS all cases; P_au 4+4 fully
   machine-checked (paper as printed still has the gap; ours is repaired).
   Human proofs of lemma-625/343-coprime/2197 remain open.
+- H29 lemma-625 HUMAN-PROVED (2026-12-07): the roadmap's "remaining work"
+  dissolves. s-shape comes from Euler condition #1 alone (s QR -> 25|s by v5
+  parity, s/25 QR-or-0 by y=5z descent); t-shape is trivial (v=1 -> t=25u^2);
+  mod-25 sum fact (no two unit-QRs sum to a unit-QR; hand form: divide by z to
+  get x'+y'=1, 10 checks) plus Hensel descent (25m QR iff m QR-or-0) yields
+  extends iff s==0 or G==0 on all 110 keys. Same shape re-proves mod-125 via
+  QR_5. Scoped: pair-statement need not hold at 5^k k>=4 (26 is QR mod 125).
+  Proof in docs/lemma-625.md (H29 section); gate tests/test_625_human.py
+  EXIT 0 (instant, F1..F4 + mod-5 analogue); test_625.py enumeration retained
+  as corroboration. Novelty still unverified.
