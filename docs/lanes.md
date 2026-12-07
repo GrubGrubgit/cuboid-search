@@ -353,3 +353,4 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
   Novelty still unverified. All prime-power residue lemmas (125/625,
   343-(1,1,1), 169-coprime, 2197) now have human proofs.
 - Ops (2026-12-07): all device procs found dead incl both sweepers (only sshd/bridge left; likely app-level kill). No data lost: jsonl intact, resume logic restarted row A-78 and row T-18 fresh. Relaunched detached (A pid 28671, T pid 28690, PPID 1, logs appended).
+- Ops cont: second wipe killed both relaunched sweepers after row A-78 (no traceback; memguard log shows swap distress but only STOP/CONT of other agents heavy procs, never kill; likely LMK/app kill). jsonl intact (verified parse). Relaunched again detached (A pid 18580, T pid 18595, PPID 1). Rows still accumulate across kills; T row 18 keeps restarting (~8h recompute at risk each wipe).
