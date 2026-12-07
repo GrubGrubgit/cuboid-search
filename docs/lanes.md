@@ -258,3 +258,25 @@ pat=(0, 0, 2) keys=148 pure_ext=148 pure_stuck=0 MIXED=0
 # (125/169/625 pattern). Old lore ("3,5,11 coprime-Euler EMPTY", "13 unique
 # full concentration at 0", "7,19,31 zero=0") irreproducible under natural
 # definitions -- WITHDRAWN, replaced by the table below.
+- H23 p^2 [0,0,1]-lift screen: UNIVERSAL EXTENSION (2026-12-07, agent).
+  Generalized the 625 screen to p in {7,11,13,17,19,29,31,37}:
+  base = mod-p Euler triples with two units + one 0; all p^3 lifts to mod p^2
+  kept iff Euler; extension = G a QR mod p^2. Result in EVERY case: stuck = 0,
+  mixed = 0 -- every Euler lift extends (p=29: 24.7M lifts; p=31: 37.5M; p=37: 87.8M).
+  So the 625 stuck-structure is SPECIAL to p = 5 (not a general p^2
+  phenomenon); the 625-rule fails maximally elsewhere (rule-viol = all lifts,
+  since its s==0/G==0 condition never fires). No new prime-power lemma from
+  this family for p >= 7. Screen script scratch/screen_plift.py (kept in
+  workspace; device copy ~/screen_plift.py).
+- Row-15 milestone (F-complete validation, 2026-12-07): lane-T row a=15 on new
+  code: tested=92, irreducible=8, undecided=84, hits=0 in 3898s. FIRST EVER
+  half-degree-irreducible verdicts (old code: 0 decisives in small-a trials);
+  confirms H17 measurement live (F-irr fires where P-und). L4 dashboard
+  re-synced (T 15 rows/479 tested/8 irr) + screenshot verified.
+  Full table (base mod-p Euler [0,0,1] triples / Euler lifts mod p^2 /
+  extend / extkeys; stuck = mixed = 0 throughout):
+  7: 36 / 12348 / 12348 / 168; 11: 120 / 159720 / 159720 / 1265;
+  13: 216 / 328536 / 328536 / 2185; 17: 384 / 1442688 / 1442688 / 7209;
+  19: 432 / 2963088 / 2963088 / 13167; 29: 1176 / 24725400 / 24725400 / 71457;
+  31: 1260 / 37536660 / 37536660 / 101370;
+  37: 1944 / 87824088 / 87824088 / 198469.
